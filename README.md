@@ -13,13 +13,9 @@
 
 - 👯 I’m looking to collaborate on **Data Visualisation Projects**
 
-- 👨‍💻 All of my projects are available at [https://nash.vercel.app](https://nash.vercel.app)
-
-- 📝 I regularly write articles on [https://nashtech.vercel.app](https://nashtech.vercel.app)
+- 👨‍💻 All of my projects are available at [https://nashworkos.vercel.app](https://nashworkos.vercel.app)
 
 - 📫 How to reach me **dodtinash@gmail.com**
-
-- 📄 Know about my experiences [https://resume.io/r/kfk3iIKhw](https://resume.io/r/kfk3iIKhw)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">

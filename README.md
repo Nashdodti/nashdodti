@@ -1,26 +1,64 @@
-<h1 align="center">Hi 👋, I'm Nash</h1>
-<h3 align="center">A passionate Data Analyst from India</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nashdodti&label=Profile%20views&color=0e75b6&style=flat" alt="nashdodti" /> </p>
-
-- 🔭 I’m currently working as **Senior Data Analyst at Uber**
-
-- 🛠️ I work across **SQL, Python, Tableau and business analytics**
-
-- 👯 I’m looking to collaborate on **Data Visualisation Projects**
-
-- 👨‍💻 All of my projects are available at [https://nashworkos.vercel.app](https://nashworkos.vercel.app)
-
-- 📫 How to reach me **dodtinash@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/nashdodti" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="nashdodti" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/nashdodti" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nashdodti" height="30" width="40" /></a>
-<a href="https://fb.com/nashdodti" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="nashdodti" height="30" width="40" /></a>
-<a href="https://instagram.com/nashdodti" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nashdodti" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/nashdodti" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="nashdodti" height="30" width="40" /></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" alt="Nash Dodti" width="100%">
+  </picture>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.scala-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scala/scala-original.svg" alt="scala" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+<h3 align="center">Senior Data Analyst at Uber · Mumbai, India</h3>
+
+<p align="center">I turn complex data into clear decisions, and I like making that feel easy.</p>
+
+<p align="center">
+  <a href="https://nashworkos.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="40"></a>
+  <a href="https://linkedin.com/in/nashdodti"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>
+  <a href="https://public.tableau.com/app/profile/zay6812"><img src="assets/btn-tableau.svg" alt="Tableau Public" height="40"></a>
+  <a href="mailto:dodtinash@gmail.com"><img src="assets/btn-email.svg" alt="Email me" height="40"></a>
+</p>
+
+## Things I've made
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nashworkos.vercel.app"><img src="assets/nash-os.jpg" alt="Nash OS, a portfolio that looks like a Mac desktop" width="100%"></a>
+      <br><b><a href="https://github.com/Nashdodti/nashosportfolio">Nash OS</a></b>
+      <br>My portfolio, built like a Mac desktop on a computer and an iPhone on a phone.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://food-fusion-portal.vercel.app"><img src="assets/foodfusion.jpg" alt="FoodFusion, a recipe site with a search box" width="100%"></a>
+      <br><b><a href="https://github.com/Nashdodti/food-fusion-portal">FoodFusion</a></b>
+      <br>A recipe site. Search by dish, or by what's already in your kitchen.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://foodscore.lovable.app"><img src="assets/foodscore.jpg" alt="FoodScore, a page for uploading a food photo" width="100%"></a>
+      <br><b><a href="https://foodscore.lovable.app">FoodScore</a></b>
+      <br>Take a photo of packaged food and AI rates how healthy it is, from 1 to 5.
+    </td>
+    <td width="50%" valign="top">
+      <b>Data projects</b>
+      <br><br>📊 <a href="https://public.tableau.com/app/profile/zay6812">Tableau dashboards</a>
+      <br>Retail sales, bank marketing, malaria and CO₂
+      <br><br>🎵 <a href="https://github.com/Nashdodti/SQL_Music_Store_Analysis">Music store analysis</a>
+      <br>Customer and sales questions in SQL
+      <br><br>🚲 <a href="https://github.com/Nashdodti/Excel-Sales-Dashboard">Bike sales dashboard</a>
+      <br>Who buys a bike, in Excel
+    </td>
+  </tr>
+</table>
+
+## What I work with
+
+| | |
+|:--|:--|
+| **Analysis** | `SQL` `Python` `R` `Excel` `A/B testing` |
+| **Dashboards** | `Tableau` `Power BI` `Looker` `Google Analytics` |
+| **Data and cloud** | `PostgreSQL` `MySQL` `SQL Server` `AWS` `GCP` `Alteryx` |
+
+## Say hello
+
+I'm always up for working together on data visualisation. Write to me at **dodtinash@gmail.com**, or find me on [X](https://twitter.com/nashdodti), [Instagram](https://instagram.com/nashdodti), [YouTube](https://www.youtube.com/c/nashdodti) and [Facebook](https://fb.com/nashdodti).
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=nashdodti&label=Profile%20views&color=c9553c&style=flat" alt="Profile views"></p>
